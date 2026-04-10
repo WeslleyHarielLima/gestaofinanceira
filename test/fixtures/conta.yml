@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  nome: MyString
+  saldo: 9.99
+  usuario: one
+  tipo_conta: one
+
+two:
+  nome: MyString
+  saldo: 9.99
+  usuario: two
+  tipo_conta: two

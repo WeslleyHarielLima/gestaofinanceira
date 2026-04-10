@@ -1,0 +1,2 @@
+class StatusTransacao < ApplicationRecord
+end

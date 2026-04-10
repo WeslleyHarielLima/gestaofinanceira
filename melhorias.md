@@ -1,0 +1,1 @@
+fazer um service para que quando api cair ele ter tudo salvo local e quando cair ele sincronizar quando a internet voltar

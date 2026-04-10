@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  nome: MyString
+  usuario: one
+  tipo_categoria: one
+
+two:
+  nome: MyString
+  usuario: two
+  tipo_categoria: two

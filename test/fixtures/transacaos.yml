@@ -1,0 +1,19 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  descricao: MyString
+  valor: 9.99
+  data: 2026-04-07
+  conta: one
+  categoria: one
+  status_transacao: one
+  frequencia: one
+
+two:
+  descricao: MyString
+  valor: 9.99
+  data: 2026-04-07
+  conta: two
+  categoria: two
+  status_transacao: two
+  frequencia: two
