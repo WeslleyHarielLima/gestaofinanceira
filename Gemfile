@@ -52,5 +52,5 @@ end
 gem "devise", "~> 5.0"
 gem "devise-jwt"
 gem "pundit"
-gem "pagy", "~> 9.0"
+gem "pagy", "~> 43.5"
 gem "blueprinter"
